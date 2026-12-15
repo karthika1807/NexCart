@@ -1,11 +1,13 @@
-
 import { useEffect, useState } from "react";
 import "./App.css";
 import Admin from "./Admin";
 import Auth from "./Auth";
 
-const API_URL = "http://localhost:5000/api/products";
-const ORDER_API_URL = "http://localhost:5000/api/orders";
+const API_URL =
+  "https://nexcart-backend-jlt2.onrender.com/api/products";
+
+const ORDER_API_URL =
+  "https://nexcart-backend-jlt2.onrender.com/api/orders";
 
 function App() {
   const [products, setProducts] = useState([]);

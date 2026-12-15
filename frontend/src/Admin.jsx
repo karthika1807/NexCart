@@ -1,8 +1,8 @@
 
 import { useEffect, useState } from "react";
 
-const API_URL = "http://localhost:5000/api/orders";
-const PRODUCT_API_URL = "http://localhost:5000/api/products";
+const API_URL = "https://nexcart-backend-jlt2.onrender.com/api/orders";
+const PRODUCT_API_URL = "https://nexcart-backend-jlt2.onrender.com/api/products";
 
 const emptyProduct = {
   name: "",

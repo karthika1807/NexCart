@@ -1,7 +1,7 @@
 
 import { useState } from "react";
 
-const AUTH_API = "http://localhost:5000/api/auth";
+const AUTH_API = "https://nexcart-backend-jlt2.onrender.com/api/auth";
 
 function Auth({ onLogin, onClose }) {
   const [isRegister, setIsRegister] = useState(false);
