@@ -56,3 +56,14 @@ Create a `.env` file inside the backend folder with your MongoDB connection stri
 
 Karthika S.  
 B.Tech CSE, VIT Vellore
+
+## Screenshots
+
+### Home Page
+![Home Page](screenshots/01-Home.jpeg)
+
+### Shopping Cart
+![Shopping Cart](screenshots/02-Cart.jpeg)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/03-Admin-Dashboard.jpeg)
